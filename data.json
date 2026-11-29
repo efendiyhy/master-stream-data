@@ -42,7 +42,8 @@
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1795367037611
+      "added": 1795367037611,
+      "synopsis": "Wiro Sableng atau Pendekar Kapak Maut Naga Geni 212 adalah tokoh fiksi serial novel yang ditulis oleh Bastian Tito. Wiro terlahir dengan nama Wira Saksana yang sejak bayi telah digembleng oleh gurunya yang terkenal di dunia persilatan dengan nama Sinto Gendeng. Wiro adalah seorang pendekar dengan senjata Kapak Maut Naga Geni 212 dan memiliki rajah \"212\" di dadanya. Wiro memiliki banyak kesaktian yang diperoleh dari berbagai guru selama petualangannya di dunia persilatan."
     },
     {
       "id": "fmws6p7l42px",
@@ -145,8 +146,8 @@
       "link": "https://x.com/Kocak_nesia/status/2123266729409433816",
       "name": "Petak Umpet",
       "type": "film",
-      "year": null,
-      "country": "",
+      "year": 2024,
+      "country": "Indonesia",
       "genres": [
         "Horor"
       ],
@@ -203,16 +204,16 @@
       "link": "https://x.com/Kocak_nesia/status/2120921037152124960",
       "name": "The Hunt",
       "type": "film",
-      "year": null,
-      "country": "",
+      "year": 2026,
+      "country": "Inggris",
       "genres": [
         "Thriller",
         "Aksi",
         "HD"
       ],
-      "poster": "",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/619/1549494.jpg",
       "synopsis": "The Hunt (bahasa Denmark: Jagten) adalah sebuah film drama Denmark 2012 yang disutradarai oleh Thomas Vinterberg dan dibintangi oleh Mads Mikkelsen. Ceritanya berlatar belakang sebuah desa Denmark kecil menjelang Natal, dan mengisahkan tentang seorang pria yang menjadi target histeria massa setelah dituduh melakukan pelecehan seksual terhadap seorang anak-anak di kelas taman kanak-kanaknya.\nFilm tersebut ditayangkan di Festival Film Internasional Toronto 2012 dan berkompetisi di Festival Film Cannes 2012 dimana Mikkelsen memenangkan Penghargaan Aktor Terbaik untuk perannya.",
-      "rating": 0,
+      "rating": 4.8,
       "votes": 0,
       "popular": false,
       "recommended": false,
@@ -223,16 +224,16 @@
       "link": "https://x.com/Kocak_nesia/status/2120481322133340568",
       "name": "Monster",
       "type": "film",
-      "year": null,
-      "country": "",
+      "year": 2004,
+      "country": "Jepang",
       "genres": [
         "Horor",
         "Thriller",
         "HD"
       ],
-      "poster": "",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/29/74582.jpg",
       "synopsis": "Monster (bahasa Jepang: 怪物, translit. Kaibutsu, Kaibutsu) adalah sebuah film drama Jepang yang disutradarai oleh Hirokazu Kore-eda dari skenario yang ditulis Yuji Sakamoto. Dibintangi Sakura Ando sebagai seorang ibu yang berhadapan dengan guru setelah dia menyadari perubahan perilaku putranya.",
-      "rating": 0,
+      "rating": 8,
       "votes": 0,
       "popular": false,
       "recommended": false,
@@ -320,14 +321,14 @@
       "link": "https://x.com/Kocak_nesia/status/2118461488214188272",
       "name": "The Canvas",
       "type": "film",
-      "year": null,
-      "country": "",
+      "year": 2020,
+      "country": "Amerika Serikat",
       "genres": [
         "Misteri",
         "Thriller"
       ],
-      "poster": "",
-      "synopsis": "",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/300/751838.jpg",
+      "synopsis": "Canvas is a 2006 drama film written and directed by Joseph Greco about a Florida family dealing with a mother who has schizophrenia. The film premiered October 2006 at the Hamptons International Film Festival in New York. Greco said the film was inspired from his childhood experiences with a schizophrenic mother.",
       "rating": 0,
       "votes": 0,
       "popular": false,
