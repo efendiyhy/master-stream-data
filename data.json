@@ -2789,12 +2789,17 @@
     {
       "id": "fmx1iszu8228",
       "link": "https://x.com/guraminyaenak/status/2125879664770224571?a=ilgH60z4wbDO_ek70Vg&s=20",
-      "name": "Judul : TUMBAL BIRAHI DUKUN JAHANAM",
+      "name": "TUMBAL BIRAHI DUKUN JAHANAM",
       "year": null,
       "genres": [],
       "poster": "",
       "synopsis": "",
-      "added": 1795937479280
+      "added": 1795937479280,
+      "type": "film",
+      "country": "",
+      "popular": false,
+      "recommended": false,
+      "episodes": []
     },
     {
       "id": "fmx1iszu95el",
