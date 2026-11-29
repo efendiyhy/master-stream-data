@@ -2859,8 +2859,11 @@
       "name": "HUSBANDS IN ACTION",
       "type": "film",
       "year": 2026,
-      "country": "",
-      "genres": [],
+      "country": "Korea Selatan",
+      "genres": [
+        "Komedi",
+        "Aksi"
+      ],
       "poster": "",
       "synopsis": "Husbands in Action (Hangul: 남편들) adalah film laga komedi Korea Selatan tahun 2026 yang disutradarai dan ditulis oleh Park Gyu-tae dengan Kim Jong-hyun sebagai penulis bersama. Film ini dibintangi oleh Jin Seon-kyu, Gong Myung, Kim Ji-seok, Yoon Kyung-ho, Kang Han-na, dan Lee Da-hee. Film ini mengikuti kisah Choong-sik, mantan suami, dan Min-seok, suami baru dari mantan istrinya, Si-nae, saat mereka bekerja sama untuk menyelamatkannya setelah ia diculik oleh sebuah organisasi kriminal.",
       "rating": 0,
