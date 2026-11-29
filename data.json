@@ -2811,10 +2811,17 @@
       "link": "https://x.com/guraminyaenak/status/2123013638923665410?a=vrK_UvyXKkoa6LoGRvo&s=20",
       "name": "White Crocodile Queen",
       "year": 1988,
-      "genres": [],
+      "genres": [
+        "Horor"
+      ],
       "poster": "https://m.media-amazon.com/images/M/MV5BOTkyMzA2NDEtMjlkYS00ZGUzLWExNTgtNWZlZjFkMTRlOTAzXkEyXkFqcGc@._V1_.jpg",
       "synopsis": "",
-      "added": 1795937479281
+      "added": 1795937479281,
+      "type": "film",
+      "country": "",
+      "popular": false,
+      "recommended": false,
+      "episodes": []
     },
     {
       "id": "fmx2g964uxm4q",
