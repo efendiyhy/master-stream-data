@@ -2644,14 +2644,14 @@
       "id": "fmx0j3pb7zur",
       "link": "https://x.com/film_semi69/status/2122052805972431217?a=WPG-By05c0w4B6BTiao&s=20",
       "name": "Sixty Nine",
-      "year": null,
+      "year": 1962,
       "genres": [
         "Extraordinary"
       ],
       "poster": "",
-      "synopsis": "",
+      "synopsis": "Locker Sixty-Nine (also known as Locker 69) is a 1962 British film directed by Norman Harrison and starring Eddie Byrne and Paul Daneman. It was written by Richard Harris based on a story by Edgar Wallace. It was an episode of the Edgar Wallace Mysteries series.",
       "type": "film",
-      "country": "",
+      "country": "Inggris",
       "popular": false,
       "recommended": false,
       "episodes": [],
@@ -2696,9 +2696,11 @@
       "link": "https://x.com/BASENONTON/status/2125342078213456277?a=1Yc-5RLuK6GTGaGoIfU&s=20",
       "name": "Gowok: Javanese Kamasutra",
       "year": 2025,
-      "genres": [],
+      "genres": [
+        "Drama"
+      ],
       "poster": "https://m.media-amazon.com/images/M/MV5BZTUxNDUwNGItMmI2Zi00NzIyLTljNmMtZWU3MWNlMzE1MWZlXkEyXkFqcGc@._V1_.jpg",
-      "synopsis": "",
+      "synopsis": "Gowok: Javanese Kamasutra (Indonesian: Gowok: Kamasutra Jawa) is a 2025 drama film written and directed by Hanung Bramantyo. The film stars Raihaanun, Lola Amaria, Alika Jantinia, Devano Danendra, and Reza Rahadian.\nThe film had its world premiere at the 54th International Film Festival Rotterdam on 2 February 2025.",
       "added": 1795937079876
     },
     {
@@ -2706,10 +2708,13 @@
       "link": "https://x.com/BASENONTON/status/2125712130653778161?a=UpNAURB5tQS32QoiUFM&s=20",
       "name": "Air Mata di Ujung Sajadah 2",
       "year": 2025,
-      "genres": [],
+      "genres": [
+        "Drama"
+      ],
       "poster": "https://m.media-amazon.com/images/M/MV5BY2U5YzUyOTMtYTQ5NC00OGRhLWIxNDYtZGUxZjk3MmUyMTk1XkEyXkFqcGc@._V1_.jpg",
-      "synopsis": "",
-      "added": 1795937079877
+      "synopsis": "Air Mata di Ujung Sajadah 2 adalah sebuah film drama religi Indonesia tahun 2025 yang disutradarai oleh Key Mangunsong. Film tersebut dibintangi oleh Titi Kamal, Citra Kirana, Daffa Wardhana, Faqih Alaydrus, Jenny Rachman dan Mbok Tun. Film tersebut dirilis pada 23 Oktober 2025.",
+      "added": 1795937079877,
+      "country": "Indonesia"
     },
     {
       "id": "fmx1ikfnqa92",
@@ -2726,32 +2731,42 @@
       "link": "https://x.com/BASENONTON/status/2120498567009984847?a=_HlzDv7nfTKi1gmf83E&s=20",
       "name": "Hide and Seek",
       "year": 2024,
-      "genres": [],
-      "poster": "https://m.media-amazon.com/images/M/MV5BYzNmMWNlOWUtY2Y4MS00NTU1LWIxNDgtNmE3MzIxYWU5MTIzXkEyXkFqcGc@._V1_.jpg",
-      "synopsis": "",
-      "added": 1795937079879
+      "genres": [
+        "Drama",
+        "Romantis"
+      ],
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/165/413203.jpg",
+      "synopsis": "Hide and Seek (Hangul: 숨바꼭질; RR: Sumbakkokjil) adalah film Korea Selatan produksi tahun 2013 bergenre thriller misteri yang ditulis dan disutradarai oleh Huh Jung yang merupakan debut penyutradaraannya. Produser film ini antara lain Kim Eui-sung, Kim Mi-hee, dan Kim Mi-jin. Hide and Seek dibintangi oleh Son Hyun-joo, Moon Jung-hee, dan Jeon Mi-seon. Film ini mengangkat kisah dua keluarga yang percaya ada orang asing tersembunyi yang menghuni rumah-rumah mereka, dan berjuang untuk melawan. Pada tahun 2013 dan 2014, film tersebut memenangi penghargaan untuk kategori Best New Director, Excellence Award, Actress in Film, Best Supporting Actress, Special Jury Prize.",
+      "added": 1795937079879,
+      "country": "Korea Selatan"
     },
     {
       "id": "fmx1iszu294v",
       "link": "https://x.com/BASENONTON/status/2101777563798663632?a=NkNcf-wjoiXAOfn6N7I&s=20",
       "name": "Night of Deception",
       "year": 2025,
-      "genres": [],
-      "poster": "https://m.media-amazon.com/images/M/MV5BOGVhNzIzMzAtMmEwOS00YTFlLTgwYjQtMmExZWQ4YzU2NTc4XkEyXkFqcGc@._V1_.jpg",
-      "synopsis": "",
-      "added": 1795937479274
+      "genres": [
+        "Horor",
+        "Thriller"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Night_of_the_Hunter_%281955_poster%29.jpg/500px-The_Night_of_the_Hunter_%281955_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "synopsis": "The Night of the Hunter is a 1955 American Southern Gothic horror thriller film directed by Charles Laughton in his sole feature film directorial credit, and starring Robert Mitchum, Shelley Winters and Lillian Gish. The screenplay by James Agee is adapted from Davis Grubb's 1953 novel. The plot is about Preacher Harry Powell (Mitchum), a serial killer who poses as a preacher and pursues two children in an attempt to get his hands on $10,000 of stolen cash hidden by their late father.\nThe novel and film draw on the true story of Harry Powers, who was hanged in 1932 for the murder of two widows and three children in Clarksburg, West Virginia.",
+      "added": 1795937479274,
+      "country": "Amerika Serikat"
     },
     {
       "id": "fmx1iszu35en",
       "link": "https://x.com/MOVIELK21/status/2126417524673884460?a=oZpKUkhjKHXjiCFegq0&s=20",
       "name": "Perempuan Pembawa Sial",
       "year": null,
-      "genres": [],
+      "genres": [
+        "Horor"
+      ],
       "poster": "",
       "synopsis": "Perempuan Pembawa Sial adalah sebuah film horor Indonesia yang disutradarai dan ditulis oleh Fajar Nugros serta diproduksi oleh IDN Pictures. Film tersebut mengangkat kisah tentang mitos perempuan Bahu Laweyan dengan budaya Jawa. Film yang ditayangkan pada 18 September 2025 tersebut menampilkan Raihaanun sebagai Mirah, Clara Bernadeth sebagai Puti, Morgan Oey sebagai Bana dan Aurra Kharishma sebagai Lasmi.",
       "added": 1795937479275,
       "type": "film",
-      "country": "",
+      "country": "Indonesia",
       "popular": false,
       "recommended": false,
       "episodes": []
@@ -2761,20 +2776,27 @@
       "link": "https://x.com/jjo_jae/status/2091619033649135822?a=wNeJKRMJM4A8s92az_M&s=20",
       "name": "Mendarat Darurat",
       "year": 2022,
-      "genres": [],
+      "genres": [
+        "Komedi",
+        "Romantis"
+      ],
       "poster": "https://m.media-amazon.com/images/M/MV5BNDgyMzFkZmYtODVkMy00MDgzLWIxZGYtMTA1ZDM0NTE5OWFkXkEyXkFqcGc@._V1_.jpg",
-      "synopsis": "",
-      "added": 1795937479276
+      "synopsis": "Mendarat Darurat adalah film komedi romantis Indonesia tahun 2022 yang disutradarai oleh Pandji Pragiwaksono. Film produksi MD Pictures ini dibintangi oleh Reza Rahadian, Luna Maya, dan Marissa Anita. Film ini ditayangkan di bioskop Indonesia pada 8 September 2022.",
+      "added": 1795937479276,
+      "country": "Indonesia"
     },
     {
       "id": "fmx1iszu5hi9",
       "link": "https://x.com/jjo_jae/status/2091865730983854474?a=i9ZCcJe4f442RjiFWks&s=20",
       "name": "Guna guna istri muda",
       "year": 2024,
-      "genres": [],
+      "genres": [
+        "Horor"
+      ],
       "poster": "https://m.media-amazon.com/images/M/MV5BNzU0Y2I5ODktZjFjNy00MTdjLTlmMDMtOTU1ZThmNDE3MTIyXkEyXkFqcGc@._V1_.jpg",
-      "synopsis": "",
-      "added": 1795937479277
+      "synopsis": "Guna-Guna Istri Muda adalah sebuah film horor klenik Indonesia tahun 2024 yang disutradarai oleh Robby Ertanto. Film tersebut menampilkan Anjasmara, Lulu Tobing, Happy Salma, Carissa Perusset, Abidzar Al Ghifari, Elang El Gibran, dan Donny Damara. Film tersebut merupakan remake dari film tahun 1977 berjudul Guna-Guna Isteri Muda. Film tersebut dirilis pada 28 November 2024.",
+      "added": 1795937479277,
+      "country": "Indonesia"
     },
     {
       "id": "fmx1iszu6kqm",
@@ -2783,8 +2805,9 @@
       "year": 2025,
       "genres": [],
       "poster": "https://m.media-amazon.com/images/M/MV5BZTM0MGI5M2MtN2JkNy00NzY5LWJhMGYtNzhmNTFjNGE3OGQyXkEyXkFqcGc@._V1_.jpg",
-      "synopsis": "",
-      "added": 1795937479278
+      "synopsis": "Mertua Ngeri Kali adalah sebuah film Indonesia tahun 2025 yang disutradarai oleh Key Mangunsong. Film tersebut dibintangi oleh Cynthia Corla , Dimas Anggara, Siti Fauziah, Farrell Rafisqy, Gita Bhebhita, Naysilla Mirdad, Bonar Manalu, dan Javed Khan King. Film tersebut tayang perdana pada 11 Desember 2025.",
+      "added": 1795937479278,
+      "country": "Indonesia"
     },
     {
       "id": "fmx1iszu7pus",
