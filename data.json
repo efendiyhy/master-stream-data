@@ -2496,9 +2496,10 @@
       "synopsis": "Street Fighter adalah film laga seni bela diri komedi Amerika tahun 2026, yang disutradarai oleh Kitao Sakurai dari skenario yang ia tulis bersama T. J. Fixman, berdasarkan cerita karya Dalan Musson dan Gary Dauberman. Film ini merupakan adaptasi live action ketiga dari waralaba permainan Street Fighter sekaligus sebuah reboot dari seri film waralaba tersebut.",
       "rating": 6.4,
       "votes": 401,
-      "popular": false,
-      "recommended": false,
-      "added": 1796028163399
+      "popular": true,
+      "recommended": true,
+      "added": 1796028163399,
+      "episodes": []
     }
   ]
 }
