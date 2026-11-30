@@ -2359,14 +2359,17 @@
       "type": "film",
       "year": 1987,
       "country": "",
-      "genres": [],
+      "genres": [
+        "21+"
+      ],
       "poster": "",
       "synopsis": "",
       "rating": 0,
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1795995254642
+      "added": 1795995254642,
+      "episodes": []
     },
     {
       "id": "fmx2h8ioqd6sf",
