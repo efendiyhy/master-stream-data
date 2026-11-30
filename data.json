@@ -2431,11 +2431,13 @@
       "type": "film",
       "year": 2023,
       "country": "Jepang",
-      "genres": [],
-      "poster": "",
+      "genres": [
+        "Aksi"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/buvBq2zLP7CcJth8tjrI4znvfEO.jpg",
       "synopsis": "Godzilla Minus One (Jepang: ゴジラ-1.0（マイナスワン）, Hepburn: Gojira Mainasu Wan) adalah sebuah film epik kaiju Jepang 2023 kaiju film directed, written, and with visual effects by Takashi Yamazaki. Diproduksi oleh Toho Studios dan Robot Communications serta didistribusikan oleh Toho, merupakan film ke-37 dalam  waralaba Godzilla, film Godzilla Toho ke-33, dan film kelima dalam waralaba era Reiwa. Film ini dibintangi Ryunosuke Kamiki, Minami Hamabe, Yuki Yamada, Munetaka Aoki, Hidetaka Yoshioka, Sakura Ando dan Kuranosuke Sasaki.",
-      "rating": 0,
-      "votes": 0,
+      "rating": 7.6,
+      "votes": 3779,
       "popular": false,
       "recommended": false,
       "added": 1796026422574
