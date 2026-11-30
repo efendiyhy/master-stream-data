@@ -152,10 +152,10 @@
       "genres": [
         "Horor"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/bJ2qLAEP3ZbA1NCJngPhHICJIqM.jpg",
       "synopsis": "Petak Umpet adalah film horor Indonesia tahun 2024 yang disutradarai oleh Rizal Mantovani berdasarkan kisah viral YouTube Diculik Wewe Gombel. Film produksi Pichouse Films serta PAW Pictures ini dibintangi oleh Randy Martin, Saskia Chadwick, dan Alesha Fadhilah Kurniawan. Petak Umpet tayang perdana di bioskop Indonesia pada 21 November 2024.",
-      "rating": 0,
-      "votes": 0,
+      "rating": 5.2,
+      "votes": 4,
       "popular": false,
       "recommended": false,
       "added": 1795406672789
@@ -283,16 +283,16 @@
       "link": "https://x.com/Kocak_nesia/status/2119201836246962563",
       "name": "Paranormal Investigations",
       "type": "film",
-      "year": null,
-      "country": "",
+      "year": 2026,
+      "country": "Amerika Serikat",
       "genres": [
         "Horor",
         "Misteri"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/hNVDrsPwbwk0XR5khmu5yLZHxF2.jpg",
       "synopsis": "",
-      "rating": 0,
-      "votes": 0,
+      "rating": 2.5,
+      "votes": 2,
       "popular": false,
       "recommended": false,
       "added": 1795406672797
@@ -342,15 +342,15 @@
       "name": "Never After Dark",
       "type": "film",
       "year": 2026,
-      "country": "",
+      "country": "Jepang",
       "genres": [
         "Horor",
         "HD"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/4rDgzOCBREeTaqZvTeFtEcnrju8.jpg",
       "synopsis": "Never After Dark (Japanese: ネバーアフターダーク) is a 2026 Japanese-language supernatural horror film written and directed by Dave Boyle. It stars Moeka Hoshi as Airi, a medium with the ability to contact and exorcise lingering ghosts from a place. She is hired to remove a dangerous spirit from a remote house, but uncovers dark secrets in the process. The film's cast also includes Kurumi Inagaki, Kento Kaku, Tae Kimura and Bokuzō Masana. Never After Dark was theatrically released on September 25, 2026 by Magnolia Pictures.",
-      "rating": 0,
-      "votes": 0,
+      "rating": 6.9,
+      "votes": 59,
       "popular": false,
       "recommended": false,
       "added": 1795406672800
