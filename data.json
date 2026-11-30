@@ -2548,7 +2548,8 @@
       "genres": [
         "Sejarah",
         "Drama",
-        "HD"
+        "HD",
+        "21+"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/9SnvmnK21QmRhke94ko9R6cSeRJ.jpg",
       "synopsis": "The Dancer (French: La Danseuse) is a 2016 biographical historical drama film about dancer Loie Fuller, directed by Stéphanie Di Giusto from a screenplay she co-wrote with Sarah Thiebaud and Thomas Bidegain, based on the novel Loïe Fuller: Danseuse de la Belle Époque by Giovanni Lista. The film stars Soko, Gaspard Ulliel, Mélanie Thierry, Lily-Rose Depp, François Damiens, Louis-Do de Lencquesaing, and Denis Ménochet. The film is a co-production between France, Belgium and Czech Republic.\nThe film made its world premiere in the Un Certain Regard section of the 2016 Cannes Film Festival.",
@@ -2556,7 +2557,8 @@
       "votes": 5,
       "popular": false,
       "recommended": false,
-      "added": 1796046810864
+      "added": 1796046810864,
+      "episodes": []
     }
   ]
 }
