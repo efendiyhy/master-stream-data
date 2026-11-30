@@ -2571,7 +2571,8 @@
       "country": "Filipina",
       "genres": [
         "Drama",
-        "HD"
+        "HD",
+        "21+"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/uhBScHjoMlrWUhsm5vPIBNvksKY.jpg",
       "synopsis": "Petrang Kabayo (lit. 'Petra the Horse') is a 2010 Filipino fantasy comedy-drama film produced and released by Viva Films. The film was directed by Wenn V. Deramas and stars comedian like Vice Ganda and his husband John Vincent Garaza. It is a remake of Petrang Kabayo at Ang Pilyang Kuting in 1988.\nAlthough receiving negative reviews from critics, the film was a box office success earning  ₱115.4 million (2010) (US$2.56 million) in its theatrical run.",
@@ -2579,7 +2580,8 @@
       "votes": 6,
       "popular": false,
       "recommended": false,
-      "added": 1796046849685
+      "added": 1796046849685,
+      "episodes": []
     }
   ]
 }
