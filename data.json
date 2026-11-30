@@ -780,10 +780,10 @@
         "Horor",
         "HD"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/fiapXpPfhW3Uqjj0jMIVtaAdGRc.jpg",
       "synopsis": "Monster Pabrik Rambut (bahasa Inggris: Sleep No More) adalah film horor fantasi tahun 2026 yang disutradarai Edwin dengan naskah yang ditulisnya bersama dengan Eka Kurniawan dan Daishi Matsunaga. Film ini merupakan hasil produksi internasional kerjasama antara Indonesia, Singapura, Jepang, Jerman, Perancis yang dibintangi oleh Rachel Amanda, Lutesha, dan Iqbaal Ramadhan. Cerita berkisah tentang dua saudara perempuan yang menemukan peristiwa mengerikan di pabrik rambut tempat mereka bekerja.",
-      "rating": 0,
-      "votes": 0,
+      "rating": 7,
+      "votes": 4,
       "popular": false,
       "recommended": false,
       "added": 1795406672825
@@ -794,15 +794,15 @@
       "name": "Project Baby",
       "type": "film",
       "year": 2023,
-      "country": "",
+      "country": "Kanada",
       "genres": [
         "Drama",
         "HD"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/yxFlnmGprte0hMbHD2r9JmDD6n7.jpg",
       "synopsis": "Baby is a 2023 Indian Telugu-language coming of age romantic drama film directed by Sai Rajesh Neelam and produced by Sreenivasa Kumar Naidu (SKN), under Mass Movie Makers. The film features Vaishnavi Chaitanya, Anand Deverakonda, and Viraj Ashwin in the lead roles and the music is composed by Vijai Bulganin.\nBaby was released on 13 July 2023 to positive reviews from critics and audiences and emerged as a major success at the box office grossing over ₹80 crore (equivalent to ₹87 crore or US$9.3 million in 2026) becoming the tenth highest-grossing Telugu film of the year.",
-      "rating": 0,
-      "votes": 0,
+      "rating": 5.4,
+      "votes": 11,
       "popular": false,
       "recommended": false,
       "added": 1795406672826
@@ -855,12 +855,12 @@
       "name": "Mumu",
       "type": "film",
       "year": 2025,
-      "country": "",
+      "country": "Filipina",
       "genres": [
         "Horor",
         "HD"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/eGDTv1P45SoMF2gxXMokWjz9tel.jpg",
       "synopsis": "Mumu may refer to:\n\nMumu, a pork dish in Papua New Guinean cuisine, can also refer to the cooking method or the feast at which the dish is eaten\nMuumuu, a loose dress of Hawaiian origin\nMumu, a nickname of Hindi film actress Mumtaz\n\"Mumu\" (short story), a short story by Ivan Turgenev published in 1854\nMumu (1959 film), a Soviet drama film\nMumu (2010 film), a French film\nMumu, a Chinese film, released in 2025, AKA \"Bu shuo hua de ai\"\nMumu (computer worm) (or Muma),  isolated in 2003\nMumu (or momo), a ghost or monster in Philippine mythology\nThe UK band The KLF were previously known as The Justified Ancients of Mu Mu\nMoo-Moo, a chain of buffet restaurants in Moscow, Russia\nMumu or Muma is the…",
       "rating": 0,
       "votes": 0,
@@ -874,14 +874,16 @@
       "name": "The Nice Ones",
       "type": "film",
       "year": 2026,
-      "country": "",
+      "country": "Inggris",
       "genres": [
+        "Fantasi",
+        "Drama",
         "HD"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/akMSRVUZRBZlR9nzbEhRPoQ4xSu.jpg",
       "synopsis": "",
-      "rating": 0,
-      "votes": 0,
+      "rating": 5.7,
+      "votes": 13,
       "popular": false,
       "recommended": false,
       "added": 1795406672830
@@ -1136,7 +1138,7 @@
         "Horor",
         "HD"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/1Xan2aP2DsLq1GWwBiRXTrvTfVP.jpg",
       "synopsis": "Erin adalah gadis yang selalu ceria, sampai rahasia di ruang tersembunyi milik ibunya mulai terungkap.",
       "rating": 0,
       "votes": 0,
@@ -1155,10 +1157,10 @@
         "Horor",
         "HD"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/vde9dinWwNXPW7EkLvhCRc5DtaI.jpg",
       "synopsis": "Sejak kecil Ningrum harus menghadapi pandangan negatif orang sekitar, hingga teror gaib datang menghantuinya.",
-      "rating": 0,
-      "votes": 0,
+      "rating": 2.1,
+      "votes": 4,
       "popular": false,
       "recommended": false,
       "added": 1795406714831
@@ -2103,16 +2105,19 @@
       "name": "Maalikaya",
       "year": 2025,
       "genres": [
+        "Drama",
         "Extraordinary"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/4DJmVEm6JupITScpsSjyyrvOMGr.jpg",
       "synopsis": "",
       "type": "film",
-      "country": "",
+      "country": "Filipina",
       "popular": false,
       "recommended": false,
       "episodes": [],
-      "added": 1795794195397
+      "added": 1795794195397,
+      "rating": 8.2,
+      "votes": 6
     },
     {
       "id": "fmx0j3pb7zur",
@@ -2120,9 +2125,10 @@
       "name": "Sixty Nine",
       "year": 1962,
       "genres": [
+        "Kriminal",
         "Extraordinary"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/5awaIZLv6TSrpS8MVub8Y38tGcE.jpg",
       "synopsis": "Locker Sixty-Nine (also known as Locker 69) is a 1962 British film directed by Norman Harrison and starring Eddie Byrne and Paul Daneman. It was written by Richard Harris based on a story by Edgar Wallace. It was an episode of the Edgar Wallace Mysteries series.",
       "type": "film",
       "country": "Inggris",
@@ -2173,9 +2179,12 @@
       "genres": [
         "Drama"
       ],
-      "poster": "https://m.media-amazon.com/images/M/MV5BZTUxNDUwNGItMmI2Zi00NzIyLTljNmMtZWU3MWNlMzE1MWZlXkEyXkFqcGc@._V1_.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/k5nijiJPCn7cFF4KMEkHXnUIgEg.jpg",
       "synopsis": "Gowok: Javanese Kamasutra (Indonesian: Gowok: Kamasutra Jawa) is a 2025 drama film written and directed by Hanung Bramantyo. The film stars Raihaanun, Lola Amaria, Alika Jantinia, Devano Danendra, and Reza Rahadian.\nThe film had its world premiere at the 54th International Film Festival Rotterdam on 2 February 2025.",
-      "added": 1795937079876
+      "added": 1795937079876,
+      "country": "Indonesia",
+      "rating": 7.9,
+      "votes": 12
     },
     {
       "id": "fmx1ikfnpse7",
@@ -2196,9 +2205,12 @@
       "name": "Sihir Tanah Kubur",
       "year": 2026,
       "genres": [],
-      "poster": "https://m.media-amazon.com/images/M/MV5BNzI1NzAxN2UtYzk1Ni00NTMwLWJkMjAtYTUxNmI5NjkzMzQ4XkEyXkFqcGc@._V1_.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/n2Xmauiiu3rzNaToB2GMQZ6WG4J.jpg",
       "synopsis": "",
-      "added": 1795937079878
+      "added": 1795937079878,
+      "country": "Indonesia",
+      "rating": 3.2,
+      "votes": 3
     },
     {
       "id": "fmx1iszu294v",
@@ -2218,18 +2230,20 @@
       "id": "fmx1iszu35en",
       "link": "https://x.com/MOVIELK21/status/2126417524673884460?a=oZpKUkhjKHXjiCFegq0&s=20",
       "name": "Perempuan Pembawa Sial",
-      "year": null,
+      "year": 2025,
       "genres": [
         "Horor"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/gtd0iEQq8mYD4zDw1hOp5cWVSkq.jpg",
       "synopsis": "Perempuan Pembawa Sial adalah sebuah film horor Indonesia yang disutradarai dan ditulis oleh Fajar Nugros serta diproduksi oleh IDN Pictures. Film tersebut mengangkat kisah tentang mitos perempuan Bahu Laweyan dengan budaya Jawa. Film yang ditayangkan pada 18 September 2025 tersebut menampilkan Raihaanun sebagai Mirah, Clara Bernadeth sebagai Puti, Morgan Oey sebagai Bana dan Aurra Kharishma sebagai Lasmi.",
       "added": 1795937479275,
       "type": "film",
       "country": "Indonesia",
       "popular": false,
       "recommended": false,
-      "episodes": []
+      "episodes": [],
+      "rating": 5.7,
+      "votes": 6
     },
     {
       "id": "fmx1iszu46eq",
@@ -2263,11 +2277,16 @@
       "link": "https://x.com/jjo_jae/status/2090565071412113720?a=UftqSnfQVJhU3IDHwL8&s=20",
       "name": "Mertua Ngeri Kali",
       "year": 2025,
-      "genres": [],
-      "poster": "https://m.media-amazon.com/images/M/MV5BZTM0MGI5M2MtN2JkNy00NzY5LWJhMGYtNzhmNTFjNGE3OGQyXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Komedi",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/yPeO6T8GIBv0Toi0n5qanOy7Lzf.jpg",
       "synopsis": "Mertua Ngeri Kali adalah sebuah film Indonesia tahun 2025 yang disutradarai oleh Key Mangunsong. Film tersebut dibintangi oleh Cynthia Corla , Dimas Anggara, Siti Fauziah, Farrell Rafisqy, Gita Bhebhita, Naysilla Mirdad, Bonar Manalu, dan Javed Khan King. Film tersebut tayang perdana pada 11 Desember 2025.",
       "added": 1795937479278,
-      "country": "Indonesia"
+      "country": "Indonesia",
+      "rating": 5.7,
+      "votes": 3
     },
     {
       "id": "fmx1iszu7pus",
@@ -2283,15 +2302,15 @@
       "id": "fmx1iszu8228",
       "link": "https://x.com/guraminyaenak/status/2125879664770224571?a=ilgH60z4wbDO_ek70Vg&s=20",
       "name": "TUMBAL BIRAHI DUKUN JAHANAM",
-      "year": null,
+      "year": 2025,
       "genres": [
         "Horor"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/mnOOgkiAEwSvRTV8QyxBLpz392Y.jpg",
       "synopsis": "",
       "added": 1795937479280,
       "type": "film",
-      "country": "",
+      "country": "Indonesia",
       "popular": false,
       "recommended": false,
       "episodes": []
@@ -2324,10 +2343,10 @@
         "Komedi",
         "Aksi"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/A01Ca3GfoUZ192ebgHHj6MYOG35.jpg",
       "synopsis": "Husbands in Action (Hangul: 남편들) adalah film laga komedi Korea Selatan tahun 2026 yang disutradarai dan ditulis oleh Park Gyu-tae dengan Kim Jong-hyun sebagai penulis bersama. Film ini dibintangi oleh Jin Seon-kyu, Gong Myung, Kim Ji-seok, Yoon Kyung-ho, Kang Han-na, dan Lee Da-hee. Film ini mengikuti kisah Choong-sik, mantan suami, dan Min-seok, suami baru dari mantan istrinya, Si-nae, saat mereka bekerja sama untuk menyelamatkannya setelah ia diculik oleh sebuah organisasi kriminal.",
-      "rating": 0,
-      "votes": 0,
+      "rating": 7.3,
+      "votes": 143,
       "popular": false,
       "recommended": false,
       "added": 1795993661262,
@@ -2344,7 +2363,7 @@
         "Horor",
         "Misteri"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/6xghYbKVULbefQrUXKLQTlJnOTq.jpg",
       "synopsis": "Misteri Rumah Darah adalah sebuah film horor Indonesia tahun 2025. Film tersebut menampilkan Wavi Zihan, Tyan Anugrah, Emil Kusumo, Ray Shidiq, Diky Chandra, dan Gendhis Maharany. Film tersebut dirilis pada 6 Maret 2025.",
       "rating": 0,
       "votes": 0,
@@ -2381,10 +2400,10 @@
       "genres": [
         "Aksi"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/zO0Wdrxnhx3KoJEvychSmnY3urC.jpg",
       "synopsis": "Hellboy II: The Golden Army adalah film pahlawan super Amerika Serikat berdasarkan karakter fiksi Hellboy karya Mike Mignola yang dirilis pada tahun 2008. Film ini disutradarai oleh Guillermo del Toro, dan dibintangi oleh Ron Perlman, Selma Blair, Doug Jones, Jeffrey Tambor, dan yang lainnya. Film ini merupakan sekuel dari film \"Hellboy\" tahun 2004, yang juga disutradarai oleh del Toro. The Golden Army diproduksi oleh Universal Studios dan Relativity Media dan dirilis oleh Universal Pictures. Berbeda dengan film pertamanya, yang menampilkan atmosfer gotik gelap, Hellboy II menampilkan atmosfer fantasi.",
-      "rating": 0,
-      "votes": 0,
+      "rating": 6.8,
+      "votes": 5851,
       "popular": false,
       "recommended": false,
       "added": 1795995310490
