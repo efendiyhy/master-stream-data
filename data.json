@@ -2354,7 +2354,7 @@
     {
       "id": "fmx69lrlxgivu",
       "link": "https://x.com/_SAMOLEE/status/2124131499729436778/video/1?t=479%2C526&a=SkbaGtd5ekK-iYXNnVE&s=09",
-      "name": "Title: The Thai Warrior",
+      "name": "The Thai Warrior",
       "type": "film",
       "year": 2003,
       "country": "",
@@ -2365,7 +2365,8 @@
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1796224356357
+      "added": 1796224356357,
+      "episodes": []
     }
   ]
 }
