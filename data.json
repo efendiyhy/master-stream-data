@@ -2467,6 +2467,25 @@
       "recommended": false,
       "added": 1796224769785,
       "episodes": []
+    },
+    {
+      "id": "fmx69vj07l105",
+      "link": "https://x.com/film_semi69/status/2122691531459219728/video/1?a=IXtioBtJIw7Zsx-L0T0&s=09",
+      "name": "Trianggulo",
+      "type": "film",
+      "year": 2025,
+      "country": "Filipina",
+      "genres": [
+        "Drama",
+        "HD"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/xSc0HZHVZlnKPu2BNxCxGlWfqHc.jpg",
+      "synopsis": "",
+      "rating": 5.8,
+      "votes": 5,
+      "popular": false,
+      "recommended": false,
+      "added": 1796224811767
     }
   ]
 }
