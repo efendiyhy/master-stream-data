@@ -1,0 +1,37 @@
+name: Tambah film dari link X
+# Dipicu dari luar (Shortcut iPhone) lewat API: POST /repos/efendiyhy/master-stream-data/dispatches
+# body: {"event_type":"add-link","client_payload":{"link":"https://x.com/.../status/123"}}
+on:
+  repository_dispatch:
+    types: [add-link]
+  workflow_dispatch:
+    inputs:
+      link:
+        description: Link postingan X
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: add-link
+  cancel-in-progress: false
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Tambahkan film
+        env:
+          LINK: ${{ github.event.client_payload.link || inputs.link }}
+        run: node scripts/add-link.mjs
+      - name: Simpan
+        run: |
+          git config user.name "master-stream-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet && { echo "Tidak ada perubahan"; exit 0; }
+          git commit -m "master-stream: tambah film dari share"
+          git pull --rebase origin main
+          git push
