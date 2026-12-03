@@ -2533,18 +2533,24 @@
     {
       "id": "fmx6axn62v8it",
       "link": "https://x.com/supertopmovie/status/2128141875429396774?a=0bai3Ie00z2wbLVtMsg&s=09",
-      "name": "Tokyo Revengers – Kembali ke Masa Lalu Demi Mengubah Takdir!",
+      "name": "Tokyo Revengers",
       "type": "film",
       "year": 2021,
-      "country": "",
-      "genres": [],
-      "poster": "",
-      "synopsis": "",
+      "country": "Jepang",
+      "genres": [
+        "Aksi",
+        "Drama",
+        "Kriminal",
+        "Fantasi"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/q8Q2VBt3rP0cSG3hNerIQuogLAH.jpg",
+      "synopsis": "Tokyo Revengers menyoroti kisah Takemichi Hanagaki (Takumi Kitamura), seorang pria berumur 26 tahun yang hidup sengsara. Ia hanya mempunyai satu kekasih saat masih SMP, bernama Hinata Tachibana.  Suatu hari, ia dikejutkan dengan berita Hinata Tachibana dan Tachibana Naoto tewas karena dibunuh oleh geng Tokyo Manji.  Baca juga: Sinopsis Step Brothers, Kisah Perseteruan Saudara Tiri Pada esok harinya, Takemichi Hanagaki terjatuh ke rel kereta api karena seseorang mendorongnya dari peron stasiun. Takemichi Hanagaki terbangun di masa 10 tahun yang lalu dan melakukan perjalanan dari waktu ke waktu. Demi menyelamatkan cinta pertama dan adiknya dari malapetaka di masa depan ia harus menjadi pemimpin geng sekolah yang ditakuti.",
       "rating": 0,
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1796226590090
+      "added": 1796226590090,
+      "episodes": []
     },
     {
       "id": "fmx7t5enex48c",
