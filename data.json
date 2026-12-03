@@ -2564,6 +2564,25 @@
       "recommended": false,
       "added": 1796317651562,
       "episodes": []
+    },
+    {
+      "id": "fmx7t7a3127i4",
+      "link": "https://x.com/lolmasterkr/status/2128470139767341156?a=NNAYio9Ax8ov2Xq9Aso&s=09",
+      "name": "Resident Evil",
+      "type": "film",
+      "year": 2026,
+      "country": "Amerika Serikat",
+      "genres": [
+        "Petualangan",
+        "HD"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "synopsis": "Kurir medis Bryan tanpa sadar mendapati dirinya berjuang demi kelangsungan hidup, saat suatu malam yang menentukan dan mengerikan runtuh menjadi kekacauan di sekelilingnya.",
+      "rating": 7.5,
+      "votes": 2737,
+      "popular": false,
+      "recommended": false,
+      "added": 1796317738957
     }
   ]
 }
