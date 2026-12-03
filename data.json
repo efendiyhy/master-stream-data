@@ -2210,7 +2210,7 @@
       "genres": [
         "Horor"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/GixweI1bqfaEOGHEOeWS7mOT9P.jpg",
       "synopsis": "Menjelang Magrib 2: Wanita yang Dirantai adalah sebuah film horor Indonesia tahun 2025 yang disutradarai oleh Helfi Kardit. Film tersebut dibintangi oleh Ajeng Fauziah, Muthia Datau, Aditya Zoni, Aurelia Lourdes, Aisha Kastolan, Ageng Kiwi, Shania Sree, Ratu Dewi Imasy dan Fendy Pradana. Film tersebut dirilis pada 4 September 2025.",
       "rating": 0,
       "votes": 0,
@@ -2433,15 +2433,18 @@
       "name": "Gamitan",
       "type": "film",
       "year": 2026,
-      "country": "",
+      "country": "Filipina",
       "genres": [
+        "Drama",
+        "Kriminal",
+        "Aksi",
         "HD",
         "21+"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/4V3L4pIHxKIUFnwR2Xbj1cF5EGJ.jpg",
       "synopsis": "",
-      "rating": 0,
-      "votes": 0,
+      "rating": 5.1,
+      "votes": 7,
       "popular": false,
       "recommended": false,
       "added": 1796224724326,
