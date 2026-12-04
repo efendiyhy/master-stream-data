@@ -2665,6 +2665,25 @@
       "popular": false,
       "recommended": false,
       "added": 1796318074565
+    },
+    {
+      "id": "fmx8z2lfzdroj",
+      "link": "https://x.com/xtensionmovies/status/2128689045564010646?a=cRHUfQrMRsyTsyg8Wuw&s=46",
+      "name": "Maharaja",
+      "type": "film",
+      "year": 1998,
+      "country": "India",
+      "genres": [
+        "Petualangan",
+        "HD"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/7aqfENdbntf8N1Jqo35zGQGX33T.jpg",
+      "synopsis": "Maharaja adalah sebuah film petualangan supernatural Hindi India 1998 yang disutradarai oleh Anil Sharma. Film ini dibintangi oleh Govinda dan Manisha Koirala dalam peran utama.",
+      "rating": 5.2,
+      "votes": 11,
+      "popular": false,
+      "recommended": false,
+      "added": 1796388064271
     }
   ]
 }
