@@ -3301,18 +3301,21 @@
     {
       "id": "fmxafk613aivh",
       "link": "https://x.com/xplayidn/status/2111804494669340835",
-      "name": "Film -Haunted Universities 3",
+      "name": "Haunted Universities",
       "type": "film",
-      "year": null,
+      "year": 1995,
       "country": "",
-      "genres": [],
+      "genres": [
+        "Horor"
+      ],
       "poster": "",
-      "synopsis": "",
+      "synopsis": "Haunted is a 1995 horror film directed by Lewis Gilbert and starring Aidan Quinn, Kate Beckinsale, Anthony Andrews, Victoria Shalet and John Gielgud. It is based on a 1988 novel of the same name by James Herbert, but makes significant changes to the original story. The film was produced by Andrews and Gilbert.",
       "rating": 0,
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1796476224135
+      "added": 1796476224135,
+      "episodes": []
     },
     {
       "id": "fmxafk6i4oncd",
