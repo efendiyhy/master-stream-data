@@ -1,14 +1,18 @@
 name: Tambah film dari link X
 # Dipicu dari luar (Shortcut iPhone) lewat API: POST /repos/efendiyhy/master-stream-data/dispatches
-# body: {"event_type":"add-link","client_payload":{"link":"https://x.com/.../status/123"}}
+# body: {"event_type":"add-link","client_payload":{"link":"https://x.com/.../status/123","alt":"1"}}
+# link boleh banyak (dipisah baris baru). alt=1: film berjudul sama dijadikan "sumber 2" (film.alt); selain itu dilewati.
 on:
   repository_dispatch:
     types: [add-link]
   workflow_dispatch:
     inputs:
       link:
-        description: Link postingan X
+        description: Link postingan X (boleh banyak, satu per baris)
         required: true
+      alt:
+        description: "1 = judul sama dijadikan sumber 2"
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -25,6 +29,7 @@ jobs:
       - name: Tambahkan film
         env:
           LINK: ${{ github.event.client_payload.link || inputs.link }}
+          ALT: ${{ github.event.client_payload.alt || inputs.alt }}
         run: node scripts/add-link.mjs
       - name: Simpan
         run: |
@@ -32,6 +37,6 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add data.json
           git diff --cached --quiet && { echo "Tidak ada perubahan"; exit 0; }
-          git commit -m "master-stream: tambah film dari share"
+          git commit -m "master-stream: tambah film / sumber 2 dari link"
           git pull --rebase origin main
           git push

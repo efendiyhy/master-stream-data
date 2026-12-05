@@ -22,7 +22,7 @@ export function guessTitle(text) {
   const t = String(text || "").replace(/https?:\/\/\S+/g, " ").replace(/[#@]\S+/g, " ").replace(/[\u{1F300}-\u{1FAFF}☀-➿️]/gu, " ");
   const lines = t.split(/\n/).map((x) => x.trim()).filter(Boolean);
   if (!lines.length) return { title: "", year: null };
-  let l = lines[0].replace(/\s*(?:[|•]|\b(?:sub\s*indo|subtitle|nonton|full\s*movie|download)\b).*$/i, ""), year = null;
+  let l = lines[0].replace(/^\s*(?:nonton|download|streaming)\s+(?:film\s+)?/i, "").replace(/\s*(?:[|•]|\b(?:sub\s*indo|subtitle|nonton|full\s*movie|download)\b).*$/i, ""), year = null;
   const m = /\((\d{4})\)|\b(19\d{2}|20\d{2})\b/.exec(l);
   if (m) { year = parseInt(m[1] || m[2], 10); l = l.slice(0, m.index) + " " + l.slice(m.index + m[0].length); }
   l = l.replace(/[“”"']/g, "").replace(/\s+/g, " ").replace(/^[\s\-|:.,()\[\]]+|[\s\-|:.,()\[\]]+$/g, "");
@@ -35,7 +35,7 @@ export function sim(a, b) {
   const inter = A.filter((w) => B.includes(w)).length;
   return { dice: (2 * inter) / (A.length + B.length), contain: inter / Math.min(A.length, B.length), min: Math.min(A.length, B.length) };
 }
-const yearOk = (a, b) => !a || !b || Math.abs(a - b) <= 1;
+export const yearOk = (a, b) => !a || !b || Math.abs(a - b) <= 1;
 function score(q, qy, title, y) {
   const s = sim(q, title);
   if (!(s.dice >= 0.6 || (s.contain >= 0.99 && s.min >= 2 && yearOk(qy, y)))) return 0;
@@ -89,17 +89,33 @@ export function lookup(query, qy, genres) {
   });
 }
 
-export async function addLink(data, link) {
+const allIds = (f) => [f.link, ...(f.alt || []), ...(f.episodes || []).map((e) => e.link)].map(tweetId).filter(Boolean);
+/** Film yang judulnya sama (dan tahun tidak bertentangan) dengan salah satu nama di names. */
+export function sameTitle(films, names, year) {
+  return films.find((f) => names.some((n) => sim(n, f.name).dice >= 0.9 && yearOk(year, f.year))); // hanya yang hampir persis: "X" bukan "X 2"
+}
+
+/** opts.alt: judul sama dijadikan "sumber 2" (film.alt); kalau tidak, dilewati. Link yang sama selalu dilewati. */
+export async function addLink(data, link, opts = {}) {
   const tid = tweetId(link);
   if (!tid) return "bukan link status X";
-  if (data.films.some((f) => tweetId(f.link) === tid)) return "sudah ada";
+  if (data.films.some((f) => allIds(f).includes(tid))) return "sudah ada (link sama)";
   const tw = (await getJson(`https://api.fxtwitter.com/status/${tid}`)).tweet || {};
   const vids = (tw.media?.videos || []);
   if (!vids.length) return "postingan tanpa video";
   const hd = vids.some((v) => (v.width || 0) >= 1280 || (v.height || 0) >= 720);
   const g = guessTitle(tw.text), title = g.title || `Tanpa judul ${tid}`; // shortcut: tidak bisa bertanya judul di latar belakang, ganti manual di web
+  const dup = (names, year) => {
+    const f = g.title && sameTitle(data.films, names, year);
+    if (!f) return null;
+    if (!opts.alt) return "judul sama, dilewati: " + f.name;
+    (f.alt ||= []).push(link);
+    return "sumber 2: " + f.name;
+  };
+  const d1 = dup([title], g.year); if (d1) return d1;
   const r = g.title ? await lookup(g.title, g.year, data.genres) : null;
   const sm = r ? sim(title, r.title) : null, official = r && (sm.dice >= 0.85 || (sm.contain >= 0.99 && sm.min >= 2));
+  const d2 = official && dup([r.title], r.year || g.year); if (d2) return d2;
   const genres = r ? [...r.genres] : [];
   if (hd) { if (!data.genres.includes("HD")) data.genres.push("HD"); genres.push("HD"); }
   data.films.push({ id: "f" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), link, name: official ? r.title : title, type: "film",
@@ -113,10 +129,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   data.films ||= []; data.genres ||= [];
   const links = [...new Set((process.env.LINK || "").match(/https?:\/\/\S+/g) || [])];
   if (!links.length) { console.log("Tidak ada link"); process.exit(1); }
+  const alt = /^(1|true|ya)$/i.test(process.env.ALT || "");
   let changed = 0;
   for (const l of links) {
-    const msg = await addLink(data, l.replace(/[)\],.;]+$/, "")).catch((e) => "gagal: " + e.message);
-    console.log(l, "->", msg); if (msg.startsWith("ditambahkan")) changed++;
+    const msg = await addLink(data, l.replace(/[)\],.;]+$/, ""), { alt }).catch((e) => "gagal: " + e.message);
+    console.log(l, "->", msg); if (msg.startsWith("ditambahkan") || msg.startsWith("sumber 2")) changed++;
+    if (changed && changed % 10 === 0) fs.writeFileSync(file, JSON.stringify(data, null, 2) + "\n"); // simpan berkala bila job terhenti
   }
   if (changed) fs.writeFileSync(file, JSON.stringify(data, null, 2) + "\n");
 }
