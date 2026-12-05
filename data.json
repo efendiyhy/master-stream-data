@@ -3284,18 +3284,19 @@
     {
       "id": "fmxafk5e8ku4w",
       "link": "https://x.com/xplayidn/status/2112353710550733262",
-      "name": "Devour 2k26",
+      "name": "Devour",
       "type": "film",
-      "year": null,
-      "country": "",
+      "year": 2005,
+      "country": "Amerika Serikat",
       "genres": [],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/ondD4TXy06jhwIrh1IaJ6cd6b5N.jpg",
       "synopsis": "",
       "rating": 0,
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1796476223312
+      "added": 1796476223312,
+      "episodes": []
     },
     {
       "id": "fmxafk613aivh",
