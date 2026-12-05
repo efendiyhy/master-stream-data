@@ -3336,18 +3336,21 @@
     {
       "id": "fmxafk72jy3kq",
       "link": "https://x.com/xplayidn/status/2111223959773716654",
-      "name": "Film - Surrender to It",
+      "name": "Surrender",
       "type": "film",
-      "year": null,
-      "country": "",
-      "genres": [],
-      "poster": "",
+      "year": 2025,
+      "country": "Amerika Serikat",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
       "synopsis": "",
       "rating": 0,
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1796476225483
+      "added": 1796476225483,
+      "episodes": []
     },
     {
       "id": "fmxafk7h8aplm",
