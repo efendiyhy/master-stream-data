@@ -3217,18 +3217,22 @@
     {
       "id": "fmxafk3t4pyg4",
       "link": "https://x.com/xplayidn/status/2113984916002402602",
-      "name": "Kuyank 2k26",
+      "name": "Kuyank",
       "type": "film",
-      "year": null,
-      "country": "",
-      "genres": [],
-      "poster": "",
-      "synopsis": "",
+      "year": 2026,
+      "country": "Indonesia",
+      "genres": [
+        "Drama",
+        "Misteri"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/lsOxkzlXVU2Tw3PqbjjJFvg0PJi.jpg",
+      "synopsis": "Rusmiati tak kunjung memiliki anak setelah bertahun-tahun menikah dengan Badri. Lantaran takut ditinggalkan oleh sang suami, dia nekat mempelajari ilmu hitam bernama kuyang agar selalu tampil cantik dan memesona. Sayangnya yang dipelajari Rusmiati berbuah petaka ketika efek dari ilmu itu malah meneror dan membuat nyawa warga desa melayang. Mau tak mau Rusmiati harus pun mempertanggungjawabkan atas apa yang terjadi dan bagaimana nasib Badri sebagai seorang suami yang harus menyelamatkan Rusmiati dari ilmu kuyangnya tersebut ?.",
       "rating": 0,
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1796476221256
+      "added": 1796476221256,
+      "episodes": []
     },
     {
       "id": "fmxafk41qr8el",
