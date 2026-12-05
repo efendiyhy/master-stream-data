@@ -4340,7 +4340,8 @@
       "year": 1992,
       "country": "",
       "genres": [
-        "Komedi"
+        "Komedi",
+        "Extraordinary"
       ],
       "poster": "",
       "synopsis": "All Ladies Do It (Italian: Così fan tutte [koˈzi ffan ˈtutte, koˈsi -]) is a 1992 Italian sex comedy film directed by Tinto Brass and starring Claudia Koll. It is loosely based on Mozart/da Ponte opera Così fan tutte.",
@@ -4348,7 +4349,9 @@
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1796485940762
+      "added": 1796485940762,
+      "alt": [],
+      "episodes": []
     },
     {
       "id": "fmxalcg85a1uv",
