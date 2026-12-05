@@ -22,10 +22,11 @@ export function guessTitle(text) {
   const t = String(text || "").replace(/https?:\/\/\S+/g, " ").replace(/[#@]\S+/g, " ").replace(/[\u{1F300}-\u{1FAFF}☀-➿️]/gu, " ");
   const lines = t.split(/\n/).map((x) => x.trim()).filter(Boolean);
   if (!lines.length) return { title: "", year: null };
-  let l = lines[0].replace(/^\s*(?:nonton|download|streaming)\s+(?:film\s+)?/i, "").replace(/\s*(?:[|•]|\b(?:sub\s*indo|subtitle|nonton|full\s*movie|download)\b).*$/i, ""), year = null;
+  let l = lines[0].replace(/\s+[-–—]\s*\((?!\s*(?:19|20)\d{2}\s*\))[^)]*\)/g, "").replace(/^\s*(?:nonton|download|streaming)\s+(?:film\s+)?/i, "").replace(/\s*(?:[|•]|\b(?:sub\s*indo|subtitle|nonton|full\s*movie|download)\b).*$/i, ""), year = null;
   const m = /\((\d{4})\)|\b(19\d{2}|20\d{2})\b/.exec(l);
   if (m) { year = parseInt(m[1] || m[2], 10); l = l.slice(0, m.index) + " " + l.slice(m.index + m[0].length); }
   l = l.replace(/[“”"']/g, "").replace(/\s+/g, " ").replace(/^[\s\-|:.,()\[\]]+|[\s\-|:.,()\[\]]+$/g, "");
+  if (l.includes("(") && !l.includes(")")) l += ")"; // pangkas ujung tadi ikut membuang ")" penutup
   return { title: l.slice(0, 90), year };
 }
 const toks = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(" ").filter((w) => w && !["the", "film", "movie"].includes(w));
