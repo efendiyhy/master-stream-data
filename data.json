@@ -4044,6 +4044,116 @@
       "popular": false,
       "recommended": false,
       "added": 1796477766889
+    },
+    {
+      "id": "fmxagtkwf5uak",
+      "link": "https://x.com/Wua44650810/status/2123603485354610931",
+      "name": "DOCTOR X: Age of the White Mafia",
+      "type": "series",
+      "year": 2026,
+      "country": "Korea Selatan",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "HD"
+      ],
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/645/1613382.jpg",
+      "synopsis": "Doctor X: Mafia in White (Korean: 닥터X: 하얀 마피아의 시대) is a 2026 South Korean medical noir television series written by Pyeon Seong-geun, directed by Lee Jung-rim, and starring Kim Ji-won, Lee Jung-eun, Son Hyun-joo, and Kim Woo-seok. Based on TV Asahi's Doctor-X: Surgeon Michiko Daimon, the series depicts a surgeon who proves her worth purely through her skill, as she operates on corrupt organizations riddled with injustice. It aired on SBS TV from October 9, to November 14, 2026, every Friday and Saturday at 21:50 (KST). It is also available for streaming on Netflix.",
+      "rating": 0,
+      "votes": 0,
+      "popular": false,
+      "recommended": false,
+      "added": 1796478342927,
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Episode 1",
+          "link": "https://x.com/Wua44650810/status/2123603485354610931"
+        },
+        {
+          "n": 2,
+          "title": "Episode 2",
+          "link": "https://x.com/Wua44650810/status/2123965873262412255"
+        },
+        {
+          "n": 3,
+          "title": "Episode 3",
+          "link": "https://x.com/Wua44650810/status/2124328513024999740"
+        },
+        {
+          "n": 4,
+          "title": "Episode 4",
+          "link": "https://x.com/Wua44650810/status/2124690900727013533"
+        },
+        {
+          "n": 5,
+          "title": "Episode 5",
+          "link": "https://x.com/Wua44650810/status/2125053288374469091"
+        },
+        {
+          "n": 6,
+          "title": "Episode 6",
+          "link": "https://x.com/Wua44650810/status/2125415927965425927"
+        },
+        {
+          "n": 7,
+          "title": "Episode 7",
+          "link": "https://x.com/Wua44650810/status/2125778316007268863"
+        },
+        {
+          "n": 8,
+          "title": "Episode 8",
+          "link": "https://x.com/Wua44650810/status/2126148505148547312"
+        },
+        {
+          "n": 9,
+          "title": "Episode 9",
+          "link": "https://x.com/Wua44650810/status/2126510893009666250"
+        },
+        {
+          "n": 10,
+          "title": "Episode 10",
+          "link": "https://x.com/Wua44650810/status/2126865731065421911"
+        },
+        {
+          "n": 11,
+          "title": "Episode 11",
+          "link": "https://x.com/Wua44650810/status/2127228119065010528"
+        },
+        {
+          "n": 12,
+          "title": "Episode 12",
+          "link": "https://x.com/Wua44650810/status/2127590758463180854"
+        }
+      ]
+    },
+    {
+      "id": "fmxagtl24xsw2",
+      "link": "https://x.com/Wua44650810/status/2119595832261431298",
+      "name": "The Judge Returns",
+      "type": "series",
+      "year": 2026,
+      "country": "Korea Selatan",
+      "genres": [
+        "Kriminal",
+        "Sci-Fi",
+        "Fantasi",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/AnfCTqCrcrKqRO1HNJEFpt6oiIx.jpg",
+      "synopsis": "The Judge Returns (Korean: 판사 이한영) is a 2026 South Korean television series based on the Naver series of the same name by Lee Hae-nal and starring Ji Sung, Park Hee-soon, and Won Jin-ah. The first season aired on MBC TV from January 2 to February 14, 2026, every Friday and Saturday at 21:50 (KST). It is also available for streaming on Wavve and TVING in South Korea, and HBO Max in selected regions.\nA second season has been confirmed in production.",
+      "rating": 8.2,
+      "votes": 28,
+      "popular": false,
+      "recommended": false,
+      "added": 1796478343132,
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Episode 1",
+          "link": "https://x.com/Wua44650810/status/2119595832261431298"
+        }
+      ]
     }
   ]
 }
