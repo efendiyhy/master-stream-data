@@ -2905,7 +2905,7 @@
     {
       "id": "fmxafju0p30e6",
       "link": "https://x.com/xplayidn/status/2123321857394999693",
-      "name": "Lizzie Borden: Rumah Kapak",
+      "name": "Rumah Kapak",
       "type": "film",
       "year": null,
       "country": "",
@@ -2918,7 +2918,8 @@
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1796476208569
+      "added": 1796476208569,
+      "episodes": []
     },
     {
       "id": "fmxafjuqyvkdn",
