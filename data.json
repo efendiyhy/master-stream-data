@@ -3109,18 +3109,22 @@
     {
       "id": "fmxafk0kiu9b5",
       "link": "https://x.com/xplayidn/status/2116422040542708202",
-      "name": "Jangan Bu4ng Ibu",
+      "name": "Jangan Buang Ibu",
       "type": "film",
-      "year": null,
-      "country": "",
-      "genres": [],
-      "poster": "",
+      "year": 2026,
+      "country": "Indonesia",
+      "genres": [
+        "Drama",
+        "Keluarga"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kN0ZKAhZX0yPDyD8jg6cd0QJyKH.jpg",
       "synopsis": "",
       "rating": 0,
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1796476217058
+      "added": 1796476217058,
+      "episodes": []
     },
     {
       "id": "fmxafk1acjzvh",
