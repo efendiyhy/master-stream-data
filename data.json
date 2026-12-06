@@ -4477,6 +4477,26 @@
       "popular": false,
       "recommended": false,
       "added": 1796485945491
+    },
+    {
+      "id": "fmxbtt5f5drtt",
+      "link": "https://x.com/ruangfilmindo/status/2129477719717298381?a=r7RQ8ZTV1F4IzQaokwk&s=09",
+      "name": "My Stupid Boss",
+      "type": "film",
+      "year": 2016,
+      "country": "Indonesia",
+      "genres": [
+        "Komedi",
+        "Drama",
+        "HD"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/xbw7vkg1prhi3gj2SWqBnYJgxov.jpg",
+      "synopsis": "Cerita tentang hubungan kerja antara Boss yang absurd dengan karyawannya. “Bossman” (Reza Rahadian) adalah orang Indonesia yang memiliki perusahaan di Kuala Lumpur.",
+      "rating": 6.9,
+      "votes": 21,
+      "popular": false,
+      "recommended": false,
+      "added": 1796560624049
     }
   ]
 }
