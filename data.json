@@ -2210,20 +2210,24 @@
     {
       "id": "fmxkfiwen5m1g",
       "link": "https://x.com/LayarNontonKu/status/2123965592160055471",
-      "name": "Andai Ibu Tidak Menikah dengan Ayah Sinopsis Singkat",
+      "name": "Andai Ibu Tidak Menikah dengan Ayah",
       "type": "film",
       "year": 2025,
-      "country": "",
+      "country": "Indonesia",
       "genres": [
-        "HD"
+        "HD",
+        "Drama",
+        "Keluarga"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/4xK5I0SlVS1z7U4fdCbkcEjxDFA.jpg",
       "synopsis": "",
       "rating": 0,
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1797080826767
+      "added": 1797080826767,
+      "alt": [],
+      "episodes": []
     }
   ]
 }
