@@ -1302,20 +1302,24 @@
     {
       "id": "fmy1i11f9d37e",
       "link": "https://x.com/nontonmovieLK21/status/2129779559428239447?RO=0i2YpAe7BNBnkJ0bSWo&s=09",
-      "name": "MOVIE : PANGKU ‍",
+      "name": "PANGKU ‍",
       "type": "film",
-      "year": null,
-      "country": "",
+      "year": 2025,
+      "country": "Indonesia",
       "genres": [
-        "HD"
+        "HD",
+        "Romantis",
+        "Drama"
       ],
-      "poster": "",
+      "poster": "https://image.tmdb.org/t/p/w500/szipx4jA3hHxqMSIinDxeRqil0e.jpg",
       "synopsis": "",
       "rating": 0,
       "votes": 0,
       "popular": false,
       "recommended": false,
-      "added": 1798112957301
+      "added": 1798112957301,
+      "alt": [],
+      "episodes": []
     }
   ]
 }
